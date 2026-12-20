@@ -3,7 +3,7 @@
 
 package:
   name: r-matlib
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7efb4f9683627bdbec3e8fdf385b317805ec492a8ea200678b2e7f1d799d4a58
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
